@@ -1,0 +1,4 @@
+﻿Report	Location
+"<a href=""SQLite Journaling/1_telemetry_ring.db-wal.txt"" target=""_blank"">telemetry_ring.db-wal</a>"	data\data\com.discord\databases\telemetry_ring.db-wal
+"<a href=""SQLite Journaling/2_androidx.work.workdb-wal.txt"" target=""_blank"">androidx.work.workdb-wal</a>"	data\data\com.discord\no_backup\androidx.work.workdb-wal
+"<a href=""SQLite Journaling/3_a-wal.txt"" target=""_blank"">a-wal</a>"	data\data\com.discord\files\kv-storage\@account.1571681642227961880\a-wal

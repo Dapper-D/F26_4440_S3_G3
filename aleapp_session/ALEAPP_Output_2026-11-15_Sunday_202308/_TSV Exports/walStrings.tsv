@@ -1,0 +1,3 @@
+﻿Report	Location
+"<a href=""SQLite Journaling/1_session.db-wal.txt"" target=""_blank"">session.db-wal</a>"	data\data\network.loki.messenger\databases\session.db-wal
+"<a href=""SQLite Journaling/2_androidx.work.workdb-wal.txt"" target=""_blank"">androidx.work.workdb-wal</a>"	data\data\network.loki.messenger\no_backup\androidx.work.workdb-wal

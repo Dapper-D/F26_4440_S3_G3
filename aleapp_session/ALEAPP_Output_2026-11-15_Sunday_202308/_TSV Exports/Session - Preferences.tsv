@@ -1,0 +1,17 @@
+﻿Key	XML Type	Value	Value as UTC (if read as epoch ms)
+pref_attachment_encrypted_secret	string	"{""iv"":""kmfGBqhhznCCN4qO"",""data"":""9m/FiJvu3q5JY6UKUzDUatAMFxm5DbIGS/PKlf4tUCxtsL/KhmAYXyZxoan8Z+mBEH1xP3+1PD3lGK8RLaYfJcxUH1ALCp+eLUVp""}"	
+has_seen_gif_metadata_warning	boolean	true	
+pref_is_using_fcm	boolean	true	
+migrated_to_disabling_kdf	boolean	true	
+last_version_code	int	456	
+pref_disable_passphrase	boolean	true	
+in_app_review_state	string	"{""type"":""waiting"",""appUpdated"":false}"	
+pref_last_vacuum_time	long	1794794300590	2026-11-16 01:58:20+00:00
+last_path_rotation	long	1794796130906	2026-11-16 02:28:50+00:00
+pref_log_encrypted_secret	string	"{""iv"":""uzBJq8EPorYO5IXw"",""data"":""qZegbVtEpMavs0JdfOD2LodxyNR0d8yiSBC7eJPU0YL5KN3EORigarmlmkVfmpls""}"	
+migrated_to_multi_part_config	boolean	true	
+pref_database_encrypted_secret	string	"{""iv"":""Lf7YMRwDtK68jUfc"",""data"":""2HLVXQbT9OOWwJa7tcMBgzCFVa6Khdc/69cDAa2e/5CPQripQTZeQyzmRYYw84am""}"	
+notifications.channels.migrated	boolean	true	
+snode_pool_seed_marker	string	MAIN_NET|https://seed1.getsession.org:4443/,https://seed2.getsession.org:4443/,https://seed3.getsession.org:4443/	
+last_snode_pool_refresh	long	1794794325520	2026-11-16 01:58:45+00:00
+poller.had_successful_poll	boolean	true	

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>ALEAPP - discordChats report</title>
+        <!-- Dark mode -->
+        <link rel="stylesheet" href="_elements/dark-mode.css">
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="_elements/all.css">
+        <!-- Google Fonts Roboto -->
+        <link rel="stylesheet" href="_elements/Roboto.css">
+        <!-- Bootstrap core CSS -->
+        <link rel="stylesheet" href="_elements/MDB-Free_4.13.0/css/bootstrap.min.css">
+        <!-- Material Design Bootstrap - TOGGLE THIS FOR ALTERNATE DESIGN!-->
+        <link rel="stylesheet" href="_elements/MDB-Free_4.13.0/css/mdb.min.css">
+        <!-- Highlight.js -->
+        <link rel="stylesheet" href="_elements/highlight.min.css">
+        <script src="_elements/highlight.min.js"></script>
+        <!-- Cal-Heatmap -->
+        <script src="_elements/d3.v7.min.js"></script>
+        <script src="_elements/cal-heatmap.min.js"></script>
+        <link rel="stylesheet" href="_elements/cal-heatmap.css">
+        <script src="_elements/popper.min.js"></script>
+        <script src="_elements/Tooltip.min.js"></script>
+        <!-- Your custom styles (optional) -->
+        <link rel="stylesheet" href="_elements/dashboard.css">
+        <link rel="stylesheet" href="_elements/chat.css">
+        <link rel="stylesheet" href="_elements/tabler-icons.css">
+        <!-- MDBootstrap Datatables  -->
+        <link rel="stylesheet" href="_elements/MDB-Free_4.13.0/css/addons/datatables.min.css" rel="stylesheet">
+        <link href="_elements/timeline/css/timeline.min.css" rel="stylesheet" />
+
+    </head>
+    <body>
+
+    <!-- Start your project here-->
+    <nav class="navbar navbar-dark fixed-top bg-dark flex-md-nowrap p-0 shadow">
+        <a class="navbar-brand col-sm-3 col-md-2 mr-0" href="index.html">ALEAPP 2026.4.6-dev</a>
+        <div class="custom-control custom-switch">
+            <input type="checkbox" class="custom-control-input" id="darkSwitch" />
+            <label class="custom-control-label mr-2" for="darkSwitch" style="color:white">Dark Switch</label>
+        </div>
+        <script src="_elements/dark-mode-switch.js"></script>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+
+            <nav class="col-md-2 d-none d-md-block bg-dark sidebar">
+                <div class="sidebar-sticky" id="sidebar_id">
+                    <ul class="nav flex-column">
+
+        <h6 class="sidebar-heading justify-content-between align-items-center px-3 mt-4 mb-1">
+            Saved Reports
+        </h6>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="index.html">
+                <span class="ti ti-home"></span> Report Home
+            </a>
+        </li>
+        
+        <h6 class="sidebar-heading justify-content-between align-items-center px-3 mt-4 mb-1">
+            Chromium
+        </h6>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="Cookies.html">
+                <span class="ti ti-world"></span> Cookies
+            </a>
+        </li>
+        
+        <h6 class="sidebar-heading justify-content-between align-items-center px-3 mt-4 mb-1">
+            Discord Chats
+        </h6>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="Discord_-_API_Cache_Entries.html">
+                <span class="ti ti-list"></span> Discord - API Cache Entries
+            </a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="Discord_-_Cached_Messages_(API_cache).html">
+                <span class="ti ti-message"></span> Discord - Cached Messages (API cache)
+            </a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="Discord_-_Cached_User_Profiles_(API_cache).html">
+                <span class="ti ti-user"></span> Discord - Cached User Profiles (API cache)
+            </a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-link  active" href="discordChats.html">
+                <span class="ti ti-message"></span> discordChats
+            </a>
+        </li>
+        
+        <h6 class="sidebar-heading justify-content-between align-items-center px-3 mt-4 mb-1">
+            Image Manager Cache
+        </h6>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="Image_Manager_Cache.html">
+                <span class="ti ti-photo"></span> Image Manager Cache
+            </a>
+        </li>
+        
+        <h6 class="sidebar-heading justify-content-between align-items-center px-3 mt-4 mb-1">
+            SQLite Journaling
+        </h6>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="walStrings.html">
+                <span class="ti ti-file"></span> walStrings
+            </a>
+        </li>
+        
+    <script>
+        var element = document.getElementById("sidebar_id");
+        var searchParams = new URLSearchParams(window.location.search);
+        if (searchParams.has('navpos')) {
+            var nav_pos = parseInt(searchParams.get('navpos'));
+            if (!isNaN(nav_pos))
+                element.scrollTop = nav_pos;
+        }
+    </script>
+
+                    </ul>
+                    <br /><br />
+                </div>
+            </nav>
+
+            <main role="main" class="col-md-9 ml-sm-auto col-lg-10 px-4">
+
+                <div class="justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+                    <img src="_elements/ALEAPP_banner.png" alt="ALEAPP banner">
+                    <h3 class="display-5">discordChats report</h1>
+                    <h6 class="animated fadeIn mb-3">Parses Discord chat messages from the kv-storage key-value store, including messages another state in its write-ahead log holds and the current state does not</h6>
+                </div>
+
+                <div id="mySpinner" class="spinner-border text-info float-right" role="status">
+                    <span class="sr-only">Loading...</span>
+                </div>
+<h6>Total number of entries: 8</h6><p class="lead">discordChats located at: data\data\com.discord\files\kv-storage\@account.1571681642227961880\a</p><br /><div class='table-responsive'><table id="dtBasicExample" class="table table-striped table-bordered table-xsm" cellspacing="0" ><thead><tr><th class="th-sm">Timestamp</th><th class="th-sm">Edited Timestamp</th><th class="th-sm">Direction</th><th class="th-sm">Username</th><th class="th-sm">Conversation</th><th class="th-sm">Content</th><th class="th-sm">Attachment</th><th class="th-sm">Record Origin</th><th class="th-sm">Channel ID</th><th class="th-sm">Server Name</th><th class="th-sm">Server ID</th><th class="th-sm">Channel Name</th><th class="th-sm">DM Recipients</th><th class="th-sm">ID</th><th class="th-sm">Attachment Filename</th><th class="th-sm">Attachment URL</th><th class="th-sm">Attachment Proxy URL</th><th class="th-sm">Mentions</th><th class="th-sm">Mention Roles</th><th class="th-sm">Pinned</th><th class="th-sm">Avatar</th><th class="th-sm">Sender ID</th><th class="th-sm">Account ID</th><th class="th-sm">Recovery Method</th><th class="th-sm">Recovery Location</th></tr></thead><tbody><tr><td>2026-11-16T01:08:07.535000+00:00</td><td></td><td>Outgoing</td><td>testuser97</td><td>DM: .d3adsec (211249226418618369)</td><td></td><td></td><td>Live</td><td>1571693316968550410</td><td></td><td></td><td></td><td>.d3adsec (211249226418618369)</td><td>1571693317471600744</td><td></td><td></td><td></td><td>[]</td><td>[]</td><td>False</td><td></td><td>1571681642227961880</td><td>1571681642227961880</td><td></td><td></td></tr><tr><td>2026-11-16T01:08:54.655000+00:00</td><td></td><td>Incoming</td><td>.d3adsec</td><td>DM: .d3adsec (211249226418618369)</td><td>Yo</td><td></td><td>Live</td><td>1571693316968550410</td><td></td><td></td><td></td><td>.d3adsec (211249226418618369)</td><td>1571693515107336233</td><td></td><td></td><td></td><td>[]</td><td>[]</td><td>False</td><td>a261609e7389e96d85fccfc0b401ad01</td><td>211249226418618369</td><td>1571681642227961880</td><td></td><td></td></tr><tr><td>2026-11-16T01:10:00.909000+00:00</td><td></td><td>Outgoing</td><td>testuser97</td><td>DM: .d3adsec (211249226418618369)</td><td>Yo</td><td></td><td>Live</td><td>1571693316968550410</td><td></td><td></td><td></td><td>.d3adsec (211249226418618369)</td><td>1571693792996757595</td><td></td><td></td><td></td><td>[]</td><td>[]</td><td>False</td><td></td><td>1571681642227961880</td><td>1571681642227961880</td><td></td><td></td></tr><tr><td>2026-11-16T01:10:25.835000+00:00</td><td></td><td>Outgoing</td><td>testuser97</td><td>DM: .d3adsec (211249226418618369)</td><td>Hello test</td><td></td><td>Live</td><td>1571693316968550410</td><td></td><td></td><td></td><td>.d3adsec (211249226418618369)</td><td>1571693897543974964</td><td></td><td></td><td></td><td>[]</td><td>[]</td><td>False</td><td></td><td>1571681642227961880</td><td>1571681642227961880</td><td></td><td></td></tr><tr><td>2026-11-16T01:11:28.022000+00:00</td><td></td><td>Outgoing</td><td>testuser97</td><td>DM: .d3adsec (211249226418618369)</td><td>Second test</td><td></td><td>Live</td><td>1571693316968550410</td><td></td><td></td><td></td><td>.d3adsec (211249226418618369)</td><td>1571694158375292959</td><td></td><td></td><td></td><td>[]</td><td>[]</td><td>False</td><td></td><td>1571681642227961880</td><td>1571681642227961880</td><td></td><td></td></tr><tr><td>2026-11-16T01:14:13.955000+00:00</td><td></td><td>Outgoing</td><td>testuser97</td><td>DM: .d3adsec (211249226418618369)</td><td></td><td></td><td>Live</td><td>1571693316968550410</td><td></td><td></td><td></td><td>.d3adsec (211249226418618369)</td><td>1571694854348738661</td><td>voice-message.ogg</td><td>https://cdn.discordapp.com/attachments/1571693316968550410/1571694854063263938/voice-message.ogg?ex=6afbaa65&amp;is=6afa58e5&amp;hm=1216b0df57ae2691aef885082c9b652badb2648d950887f8846eba223a349c8f&amp;</td><td>https://media.discordapp.net/attachments/1571693316968550410/1571694854063263938/voice-message.ogg?ex=6afbaa65&amp;is=6afa58e5&amp;hm=1216b0df57ae2691aef885082c9b652badb2648d950887f8846eba223a349c8f&amp;</td><td>[]</td><td>[]</td><td>False</td><td></td><td>1571681642227961880</td><td>1571681642227961880</td><td></td><td></td></tr><tr><td>2026-11-16T01:10:07.734000+00:00</td><td>2026-11-16T01:15:40.617927+00:00</td><td>Outgoing</td><td>testuser97</td><td>DM: .d3adsec (211249226418618369)</td><td>Edited text</td><td></td><td>Live</td><td>1571693316968550410</td><td></td><td></td><td></td><td>.d3adsec (211249226418618369)</td><td>1571693821622747187</td><td></td><td></td><td></td><td>[]</td><td>[]</td><td>False</td><td></td><td>1571681642227961880</td><td>1571681642227961880</td><td></td><td></td></tr><tr><td>2026-11-16T01:23:01.121000+00:00</td><td></td><td>Outgoing</td><td>testuser97</td><td>DM: .d3adsec (211249226418618369)</td><td>delete me</td><td></td><td>Live</td><td>1571693316968550410</td><td></td><td></td><td></td><td>.d3adsec (211249226418618369)</td><td>1571697065443196948</td><td></td><td></td><td></td><td>[]</td><td>[]</td><td>False</td><td></td><td>1571681642227961880</td><td>1571681642227961880</td><td></td><td></td></tr></tbody><tfoot><tr><th>Timestamp</th><th>Edited Timestamp</th><th>Direction</th><th>Username</th><th>Conversation</th><th>Content</th><th>Attachment</th><th>Record Origin</th><th>Channel ID</th><th>Server Name</th><th>Server ID</th><th>Channel Name</th><th>DM Recipients</th><th>ID</th><th>Attachment Filename</th><th>Attachment URL</th><th>Attachment Proxy URL</th><th>Mentions</th><th>Mention Roles</th><th>Pinned</th><th>Avatar</th><th>Sender ID</th><th>Account ID</th><th>Recovery Method</th><th>Recovery Location</th></tr></tfoot></table></div>
+            </main>
+        </div>
+    </div>
+
+    <!-- End your project here-->
+
+    <!-- jQuery -->
+    <script type="text/javascript" src="_elements/MDB-Free_4.13.0/js/jquery.min.js"></script>
+    <!-- Bootstrap tooltips -->
+    <script type="text/javascript" src="_elements/MDB-Free_4.13.0/js/popper.min.js"></script>
+    <!-- Bootstrap core JavaScript -->
+    <script type="text/javascript" src="_elements/MDB-Free_4.13.0/js/bootstrap.js"></script>
+    <!-- MDB core JavaScript -->
+    <script type="text/javascript" src="_elements/MDB-Free_4.13.0/js/mdb.min.js"></script>
+    <!-- Your custom scripts -->
+    <!-- MDBootstrap Datatables  -->
+    <script type="text/javascript" src="_elements/MDB-Free_4.13.0/js/addons/datatables.min.js"></script>
+    <!-- Chart.js -->
+    <script type="text/javascript" src="_elements/chart.umd.min.js"></script>
+    <script type="text/javascript" src="_elements/moment.min.js"></script>
+    <script type="text/javascript" src="_elements/timeline/js/timeline.min.js"></script>
+    <!-- Garmin Functions -->
+    <script type="text/javascript" src="_elements/garmin-functions.js"></script>
+    <script type="text/javascript" src="_elements/chat.js"></script>
+
+    <script>
+        $(document).ready(function() {
+            $('#dtBasicExample').DataTable({
+                //"scrollY": "60vh",
+                //"scrollX": "10%",
+                //"scrollCollapse": true,
+                "aLengthMenu": [[ 15, 50, 100, -1 ], [ 15, 50, 100, "All" ]],
+            });
+            $('.dataTables_length').addClass('bs-select');
+            $('#mySpinner').remove();
+            //$('#infiniteLoading').remove();
+        });
+    </script>
+
+    <script>
+        var elemScrollTop = document.getElementById("sidebar_id").scrollTop.toString();
+        document.addEventListener("DOMContentLoaded", function() {
+            var element = document.getElementById("sidebar_id");
+            element.addEventListener("scroll", function() {
+                elemScrollTop = document.getElementById("sidebar_id").scrollTop.toString();
+            });
+        });
+        $('a.nav-link').click(function(e) {
+            e.preventDefault();
+            location.href = $(this).attr('href') + "?navpos=" + elemScrollTop;
+        });
+    </script>
+
+    </body>
+</html>

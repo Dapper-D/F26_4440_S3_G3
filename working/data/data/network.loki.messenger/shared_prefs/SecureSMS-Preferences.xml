@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="has_migrated_keys" value="true" />
+    <string name="pref_identity_public_v3_encrypted">{&quot;iv&quot;:&quot;Hu0DAuPgpNA/+9R4&quot;,&quot;data&quot;:&quot;mGdYKtkPNd8AWEg8GV8iwuVB4VlgFXTlcbgdNCiZa9DtL+b2TwEXquVJNqNGxiFy2xTLDpVUmBOX7OtR&quot;}</string>
+    <string name="pref_identity_private_v3_encrypted">{&quot;iv&quot;:&quot;t96LDCiRi44oW96F&quot;,&quot;data&quot;:&quot;ZjHc8BnBkxEdR7fcp6lBNq34SBPDpd2/XtvFLssZIaSaiu1Xzr62pgvc48X1rHABMEIpoq+HzP4Bgiio&quot;}</string>
+</map>

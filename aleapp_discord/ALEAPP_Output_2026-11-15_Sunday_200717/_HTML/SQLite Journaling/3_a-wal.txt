@@ -1,0 +1,59 @@
+user_settings@
+{"id":2,"valuzz
+(
+{"id":2,"value":{"proto":"CgIYAWIiCiAJChDEnb7GzxUSFQgBEgbFqZiPnjQY////////////AQ=="}}#q	
+cache
+version
+hello
+x
+02
+user_search_items
+211249226418618369
+{"id":"211249226418618369","type":1,"user":{"id":"211249226418618369","username":".d3adsec","discriminator":"0","avatar":"a261609e7389e96d85fccfc0b401ad01","avatarDecorationData":null,"email":null,"verified":false,"bot":false,"system":false,"mfaEnabled":false,"mobile":false,"desktop":false,"flags":0,"publicFlags":0,"purchasedFlags":0,"premiumUsageFlags":0,"phone":null,"guildMemberAvatars":{},"hasBouncedEmail":false,"personalConnectionId":null,"globalName":"D3adsec","banner":null,"primaryGuild":null,"collectibles":null,"displayNameStyles":null,"typingIndicatorStyle":null,"premiumState":null,"perks":null,"restrictedSchedule":null,"appTransactionIds":null},"names":{"D3adsec":["d3adsec"],".d3adsec":[".d3adsec"]},"affinity":0}
+6v
+$8
+read_states
+2-1571681642227961880
+{"channelId":"1571681642227961880","type":2,"_guildId":null,"_persisted":false,"_lastMessageId":"1571696990268555364","_lastMessageTimestamp":1794792163198,"_ackMessageId":null,"_ackMessageTimestamp":0,"ackPinTimestamp":0,"lastPinTimestamp":0,"_mentionCount":1}
+s
+2<
+non_guild_versions
+highest_last_message_id
+{"id":"highest_last_message_id","versionString":"1571697065443196948"}
+
+*4
+guild_channels
+1571693316968550410
+{"flags_":0,"guild_id":null,"id":"1571693316968550410","isMessageRequest":false,"isMessageRequestTimestamp":null,"isSpam":false,"lastMessageId":null,"name":"","nicks":{},"rawRecipients":[{"username":".d3adsec","primary_guild":null,"id":"211249226418618369","discriminator":"0","clan":null,"avatar":"a261609e7389e96d85fccfc0b401ad01","publicFlags":0,"avatarDecorationData":null,"collectibles":null,"globalName":"D3adsec","displayNameStyles":null}],"recipients":["211249226418618369"],"recipientFlags":0,"safetyWarnings":[],"type":1}
+P<	66
+force_resy
+k
+2>
+private[u	22
+read_state_version
+{"id":"read_state_version","version":4}
+t
+2>
+private_channels_version
+{"id":"private_channels_version","versionString":"1571697065443196948"}Pr	66
+force_resync_version
+force-resync-version
+{"version":"stable-301"}
+dw
+$8
+0-1571693316968550410
+{"channelId":"1571693316968550410","type":0,"_guildId":null,"_persisted":true,"_lastMessageId":"1571697065443196948","_lastMessageTimestamp":1794792181121,"_ackMessageId":"1571697065443196948","_ackMessageTimestamp":1794792181121,"ackPinTimestamp":0,"lastPinTimestamp":0,"_mentionCount":0,"lastViewed":4338}
+user_settings?
+{"id":1,"value":{"proto":"CgIYBCIJMb8AwCCm/KQVQgmSAQDyAQCAAgNaCSoHCJKqpY+eNGILCgcKBWVuLVVTEgA="}}a{	28
+user_settings_version
+{"id":"user_settings_version","version":4}m
+user_guild_settings_version
+{"id":"user_guild_settings_version","version":0}W
+api_code_version
+{"id":"api_code_version","version":1}
+n;
+&}
+(
+{"id":2,"value":{"proto":"CgIYAjKrAgoVCgMxMDASDggBEgaTrqWPnjQYZCBkChYKBGV5ZXMSDggBEgaSrqWPnjQYZCBkCiAKDmZvcmtfYW5kX2tuaWZlEg4IARIGk66lj540GGQgZAocCgp0aXJlZF9mYWNlEg4IARIGk66lj540GGQgZAoXCgV3ZWFyeRIOCAESBpOupY+eNBhkIGQKFQoDeXVtEg4IARIGk66lj540GGQgZAocCgp0aHVtYnNkb3duEg4IARIGnNnRj540GGQgZAoWCgRwb29wEg4IARIGk66lj540GGQgZAocCgp3YXRlcm1lbG9uEg4IARIGk66lj540GGQgZAoaCghsYXVnaGluZxIOCAESBpOupY+eNBhkIGQKGgoIdGh1bWJzdXASDggBEgaSrqWPnjQYZCBkYiIKIAkKEMSdvsbPFRIVCAESBsWpmI+eNBj///////////8BarECCh0KAzEwMBIWCAISDJOupY+eNJOupY+eNBjoAiDIAQobCghwb2ludF91cBIPCAESBpSupY+eNBi0ASBkChcKBGV5ZXMSDwgBEgaUrqWPnjQYtAEgZAoUCgF4Eg8IARIGlK6lj540GLQBIGQKIwoQd2hpdGVfY2hlY2tfbWFyaxIPCAESBpSupY+eNBi0ASBkChgKBXdlYXJ5Eg8IARIGlK6lj540GLQBIGQKGAoFaGVhcnQSDwgBEgaUrqWPnjQYtAEgZAoqCgp0aHVtYnNkb3duEhwIAxISk66lj540k66lj540m9nRj540GLgDIKwCChsKCGxhdWdoaW5nEg8IARIGlK6lj540GLQBIGQKIgoIdGh1bWJzdXASFggCEgyTrqWPnjSTrqWPnjQY6AIgyAE="}}#q	
+{"flags_":0,"guild_id":null,"id":"1571693316968550410","isMessageRequest":false,"isMessageRequestTimestamp":null,"isSpam":false,"lastMessageId":null,"name":"","nicks":{},"rawRecipients":[{"username":".d3adsec","primary_guild":null,"id":"211249226418618369","discriminator":"0","clan":null,"avatar":"a261609e7389e96d85fccfc0b401ad01","publicFlags":0,"avatarDecorationData":null,"collectibles":null,"globalName":"D3adsec","displayNameStyles":null}],"recipients":["211249226418618369"],"recipientFlags":0,"safetyWarnings":[],"type":1}[u	22
+{"id":1,"value":{"proto":"CgIYBCIJMb8AwCCm/KQVQgmSAQDyAQCAAgNaCSoHCJKqpY+eNGILCgcKBWVuLVVTEgA="}}a~	28

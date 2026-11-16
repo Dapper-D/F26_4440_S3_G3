@@ -1,0 +1,134 @@
+]
+&
+	8
+*
+e29ee640-615a-42b3-ac9a-ae9c50a925fdorg.thoughtcrime.securesms.notifications.BackgroundPollWorkerandroidx.work.OverwritingInputMerger
+
+ONE_TO_ONE
+GROUPS
+OPEN_GROUPS
+REQUEST_TARGETS
+BackgroundPollWorker
+54527d99-e327-4792-8942-e5e2226df6fdorg.thoughtcrime.securesms.pro.RevocationListPollingWorkerandroidx.work.OverwritingInputMerger
+RevocationListPollingWorker
+b3bbee6a-f916-45b1-a9c0-02ebe4b5bd53
+org.thoughtcrime.securesms.notifications.PushRegistrationWorkerandroidx.work.OverwritingInputMerger
+PushRegistrationWorker
+b606da1c-a2fe-402b-a363-b79e1ca347f7
+org.thoughtcrime.securesms.pro.RevocationListPollingWorkerandroidx.work.OverwritingInputMerger
+aa4deee8-2413-4c1b-a077-4ee6120a8efforg.thoughtcrime.securesms.attachments.AvatarReuploadWorkerandroidx.work.OverwritingInputMerger
+AvatarReuploadWorker
+8e256e2d-255d-47dc-8c69-cd5f81074277org.thoughtcrime.securesms.util.VersionDataFetcher$Workerandroidx.work.OverwritingInputMerger
+VersionDataFetcher$Worker
+26955774-61c0-4ea2-8d3e-2e8b33748887org.thoughtcrime.securesms.tokenpage.TokenDropNotificationWorkerandroidx.work.OverwritingInputMerger
+TokenDropNotificationWorker
+e29ee640-615a-42b3-ac9a-ae9c50a925fd
+)
+54527d99-e327-4792-8942-e5e2226df6fd
+b606da1c-a2fe-402b-a363-b79e1ca347f7
+b3bbee6a-f916-45b1-a9c0-02ebe4b5bd53
+aa4deee8-2413-4c1b-a077-4ee6120a8eff
+8e256e2d-255d-47dc-8c69-cd5f81074277
+	26955774-61c0-4ea2-8d3e-2e8b33748887
+e29ee640-615a-42b3-ac9a-ae9c50a925fd
+26955774-61c0-4ea2-8d3e-2e8b33748887
+g%w
+next_job_scheduler_id
+W
+&
+2f82ad35-321c-492b-8aa8-ad9c51bac94aorg.thoughtcrime.securesms.notifications.BackgroundPollWorkerandroidx.work.OverwritingInputMerger
+2f82ad35-321c-492b-8aa8-ad9c51bac94a
+Uorg.thoughtcrime.securesms.pro.RevocationListPollingWorker54527d99-e327-4792-8942-e5e2226df6fdb
+Uorg.thoughtcrime.securesms.pro.RevocationListPollingWorkerb606da1c-a2fe-402b-a363-b79e1ca347f7g
+Uorg.thoughtcrime.securesms.notifications.PushRegistrationWorkerb3bbee6a-f916-45b1-a9c0-02ebe4b5bd53c
+Uorg.thoughtcrime.securesms.attachments.AvatarReuploadWorkeraa4deee8-2413-4c1b-a077-4ee6120a8eff`
+Uorg.thoughtcrime.securesms.util.VersionDataFetcher$Worker8e256e2d-255d-47dc-8c69-cd5f81074277N
+[USESSION_TOKEN_DROP_INITIAL_NOTIFICATION26955774-61c0-4ea2-8d3e-2e8b33748887h
+Uorg.thoughtcrime.securesms.tokenpage.TokenDropNotificationWorker26955774-61c0-4ea2-8d3e-2e8b33748887e	
+Uorg.thoughtcrime.securesms.notifications.BackgroundPollWorker2f82ad35-321c-492b-8aa8-ad9c51bac94a
+org.thoughtcrime.securesms.notifications.BackgroundPollWorker2f82ad35-321c-492b-8aa8-ad9c51bac94a	d
+org.thoughtcrime.securesms.pro.RevocationListPollingWorker54527d99-e327-4792-8942-e5e2226df6fd
+org.thoughtcrime.securesms.pro.RevocationListPollingWorkerb606da1c-a2fe-402b-a363-b79e1ca347f7
+org.thoughtcrime.securesms.notifications.PushRegistrationWorkerb3bbee6a-f916-45b1-a9c0-02ebe4b5bd53
+org.thoughtcrime.securesms.attachments.AvatarReuploadWorkeraa4deee8-2413-4c1b-a077-4ee6120a8eff
+org.thoughtcrime.securesms.util.VersionDataFetcher$Worker8e256e2d-255d-47dc-8c69-cd5f81074277
+SESSION_TOKEN_DROP_INITIAL_NOTIFICATION26955774-61c0-4ea2-8d3e-2e8b33748887
+org.thoughtcrime.securesms.tokenpage.TokenDropNotificationWorker26955774-61c0-4ea2-8d3e-2e8b33748887
+2f82ad35-321c-492b-8aa8-ad9c51bac94a	(
+CURevocationListPollingWorker54527d99-e327-4792-8942-e5e2226df6fdB
+CURevocationListPollingWorkerb606da1c-a2fe-402b-a363-b79e1ca347f7?
+=Upush-registration-workerb3bbee6a-f916-45b1-a9c0-02ebe4b5bd536
++Uavatar-reuploadaa4deee8-2413-4c1b-a077-4ee6120a8eff?
+=UVersionDataFetcherWorker8e256e2d-255d-47dc-8c69-cd5f81074277N
+[USESSION_TOKEN_DROP_INITIAL_NOTIFICATION26955774-61c0-4ea2-8d3e-2e8b33748887;
+5UBackgroundPollWorker2f82ad35-321c-492b-8aa8-ad9c51bac94a
+BackgroundPollWorker2f82ad35-321c-492b-8aa8-ad9c51bac94a
+RevocationListPollingWorker54527d99-e327-4792-8942-e5e2226df6fd
+RevocationListPollingWorkerb606da1c-a2fe-402b-a363-b79e1ca347f7
+push-registration-workerb3bbee6a-f916-45b1-a9c0-02ebe4b5bd53
+avatar-reuploadaa4deee8-2413-4c1b-a077-4ee6120a8eff
+VersionDataFetcherWorker8e256e2d-255d-47dc-8c69-cd5f81074277
+1]yK
+2f82ad35-321c-492b-8aa8-ad9c51bac94a)
+next_job_scheduler_id
+}	8
+	A&
+mW(
+last_force_stop_ms
+last_force_stop_ms
+y
+*
+2f82ad35-321c-492b-8aa8-ad9c51bac94a)
+next_job_scheduler_id
+next_job_scheduler_id
+|S7
+Uorg.thoughtcrime.securesms.notifications.PushRegistrationWorkerb3bbee6a-f916-45b1-a9c0-02ebe4b5bd53c
+
+d<V
+
+org.thoughtcrime.securesms.attachments.AvatarReuploadWorkeraa4deee8-2413-4c1b-a077-4ee6120a8eff
+b
+aa4deee8-2413-4c1b-a077-4ee6120a8eff
+(
+t0
+*
+aa4deee8-2413-4c1b-a077-4ee6120a8eff)
+aa4deee8-2413-4c1b-a077-4ee6120a8eff	)
+d	A
+e	#U
+d14d1af3-7207-493d-a286-958a5ef2a145org.thoughtcrime.securesms.notifications.PushRegistrationWorkerandroidx.work.OverwritingInputMerger
+d14d1af3-7207-493d-a286-958a5ef2a145	(
+1E%:6
+}K
+Uorg.thoughtcrime.securesms.pro.RevocationListPollingWorkerb606da1c-a2fe-402b-a363-b79e1ca347f7g
+Uorg.thoughtcrime.securesms.notifications.PushRegistrationWorkerd14d1af3-7207-493d-a286-958a5ef2a145c
+
+org.thoughtcrime.securesms.notifications.PushRegistrationWorkerd14d1af3-7207-493d-a286-958a5ef2a145e
+d14d1af3-7207-493d-a286-958a5ef2a145(
+CURevocationListPollingWorkerb606da1c-a2fe-402b-a363-b79e1ca347f7?	
+=Upush-registration-workerd14d1af3-7207-493d-a286-958a5ef2a1456
+push-registration-workerd14d1af3-7207-493d-a286-958a5ef2a145	8
+8xy7
+
+j	#U
+d14d1af3-7207-493d-a286-958a5ef2a145
+d14d1af3-7207-493d-a286-958a5ef2a145
+)
+Api
+j	#U	
+	C
+k	#U
+d14d1af3-7207-493d-a286-958a5ef2a145
+&	C
+e29ee640-615a-42b3-ac9a-ae9c50a925fd	)
+next_job_scheduler_id
+
+wIkKS
+Q
+&
+D'
+&
+oZ	
+
+5U	BackgroundPollWorkerc89021c1-c121-46c1-844f-78f1d1ae74fc
+U	c89021c1-c121-46c1-844f-78f1d1ae74fc

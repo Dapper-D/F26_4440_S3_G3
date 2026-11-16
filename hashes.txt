@@ -1,0 +1,10 @@
+
+C:\Users\olada\Desktop\GP3_Dapo\evidence>certutil -hashfile discord_data.tar.gz SHA256
+SHA256 hash of discord_data.tar.gz:
+4c887342b37ab072edfe7a9481d1dd9bcd3c69bfa01f824d00e9820a5bc9be9a
+CertUtil: -hashfile command completed successfully.
+
+C:\Users\olada\Desktop\GP3_Dapo\evidence>certutil -hashfile session_data.tar.gz SHA256
+SHA256 hash of session_data.tar.gz:
+66a1abfb60a40ea8ec65963ae5453aaa368bad643ff7b906d2633a2f3b09c73f
+CertUtil: -hashfile command completed successfully.

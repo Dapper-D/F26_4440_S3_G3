@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>ALEAPP - Discord - API Cache Entries report</title>
+        <!-- Dark mode -->
+        <link rel="stylesheet" href="_elements/dark-mode.css">
+        <!-- Font Awesome -->
+        <link rel="stylesheet" href="_elements/all.css">
+        <!-- Google Fonts Roboto -->
+        <link rel="stylesheet" href="_elements/Roboto.css">
+        <!-- Bootstrap core CSS -->
+        <link rel="stylesheet" href="_elements/MDB-Free_4.13.0/css/bootstrap.min.css">
+        <!-- Material Design Bootstrap - TOGGLE THIS FOR ALTERNATE DESIGN!-->
+        <link rel="stylesheet" href="_elements/MDB-Free_4.13.0/css/mdb.min.css">
+        <!-- Highlight.js -->
+        <link rel="stylesheet" href="_elements/highlight.min.css">
+        <script src="_elements/highlight.min.js"></script>
+        <!-- Cal-Heatmap -->
+        <script src="_elements/d3.v7.min.js"></script>
+        <script src="_elements/cal-heatmap.min.js"></script>
+        <link rel="stylesheet" href="_elements/cal-heatmap.css">
+        <script src="_elements/popper.min.js"></script>
+        <script src="_elements/Tooltip.min.js"></script>
+        <!-- Your custom styles (optional) -->
+        <link rel="stylesheet" href="_elements/dashboard.css">
+        <link rel="stylesheet" href="_elements/chat.css">
+        <link rel="stylesheet" href="_elements/tabler-icons.css">
+        <!-- MDBootstrap Datatables  -->
+        <link rel="stylesheet" href="_elements/MDB-Free_4.13.0/css/addons/datatables.min.css" rel="stylesheet">
+        <link href="_elements/timeline/css/timeline.min.css" rel="stylesheet" />
+
+    </head>
+    <body>
+
+    <!-- Start your project here-->
+    <nav class="navbar navbar-dark fixed-top bg-dark flex-md-nowrap p-0 shadow">
+        <a class="navbar-brand col-sm-3 col-md-2 mr-0" href="index.html">ALEAPP 2026.4.6-dev</a>
+        <div class="custom-control custom-switch">
+            <input type="checkbox" class="custom-control-input" id="darkSwitch" />
+            <label class="custom-control-label mr-2" for="darkSwitch" style="color:white">Dark Switch</label>
+        </div>
+        <script src="_elements/dark-mode-switch.js"></script>
+    </nav>
+
+    <div class="container-fluid">
+        <div class="row">
+
+            <nav class="col-md-2 d-none d-md-block bg-dark sidebar">
+                <div class="sidebar-sticky" id="sidebar_id">
+                    <ul class="nav flex-column">
+
+        <h6 class="sidebar-heading justify-content-between align-items-center px-3 mt-4 mb-1">
+            Saved Reports
+        </h6>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="index.html">
+                <span class="ti ti-home"></span> Report Home
+            </a>
+        </li>
+        
+        <h6 class="sidebar-heading justify-content-between align-items-center px-3 mt-4 mb-1">
+            Chromium
+        </h6>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="Cookies.html">
+                <span class="ti ti-world"></span> Cookies
+            </a>
+        </li>
+        
+        <h6 class="sidebar-heading justify-content-between align-items-center px-3 mt-4 mb-1">
+            Discord Chats
+        </h6>
+        
+        <li class="nav-item">
+            <a class="nav-link  active" href="Discord_-_API_Cache_Entries.html">
+                <span class="ti ti-list"></span> Discord - API Cache Entries
+            </a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="Discord_-_Cached_Messages_(API_cache).html">
+                <span class="ti ti-message"></span> Discord - Cached Messages (API cache)
+            </a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="Discord_-_Cached_User_Profiles_(API_cache).html">
+                <span class="ti ti-user"></span> Discord - Cached User Profiles (API cache)
+            </a>
+        </li>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="discordChats.html">
+                <span class="ti ti-message"></span> discordChats
+            </a>
+        </li>
+        
+        <h6 class="sidebar-heading justify-content-between align-items-center px-3 mt-4 mb-1">
+            Image Manager Cache
+        </h6>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="Image_Manager_Cache.html">
+                <span class="ti ti-photo"></span> Image Manager Cache
+            </a>
+        </li>
+        
+        <h6 class="sidebar-heading justify-content-between align-items-center px-3 mt-4 mb-1">
+            SQLite Journaling
+        </h6>
+        
+        <li class="nav-item">
+            <a class="nav-link " href="walStrings.html">
+                <span class="ti ti-file"></span> walStrings
+            </a>
+        </li>
+        
+    <script>
+        var element = document.getElementById("sidebar_id");
+        var searchParams = new URLSearchParams(window.location.search);
+        if (searchParams.has('navpos')) {
+            var nav_pos = parseInt(searchParams.get('navpos'));
+            if (!isNaN(nav_pos))
+                element.scrollTop = nav_pos;
+        }
+    </script>
+
+                    </ul>
+                    <br /><br />
+                </div>
+            </nav>
+
+            <main role="main" class="col-md-9 ml-sm-auto col-lg-10 px-4">
+
+                <div class="justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+                    <img src="_elements/ALEAPP_banner.png" alt="ALEAPP banner">
+                    <h3 class="display-5">Discord - API Cache Entries report</h1>
+                    <h6 class="animated fadeIn mb-3">Index of the exchanges held in the Discord app's OkHttp response cache: the URL requested, when it was sent and received, the status, the content type and size, and the cached image where the body is one.</h6>
+                </div>
+
+                <div id="mySpinner" class="spinner-border text-info float-right" role="status">
+                    <span class="sr-only">Loading...</span>
+                </div>
+<h6>Total number of entries: 21</h6><p class="lead">Discord - API Cache Entries located at: data\data\com.discord\cache\http-cache\116799f7d931e88514d4e5545b05e0ea.0
+data\data\com.discord\cache\http-cache\169be499606315f4c42b75b02e39a5af.0
+data\data\com.discord\cache\http-cache\1b396c7648c5592fa9dc692efc16f1ab.0
+data\data\com.discord\cache\http-cache\1c8db3f01e3b59394352ed3576cf5b54.0
+data\data\com.discord\cache\http-cache\1d4ee4297264a95a8383857ba87ab7b3.0
+data\data\com.discord\cache\http-cache\3d328aef3e4929a5f6dcfc48f51afcaf.0
+data\data\com.discord\cache\http-cache\47e02af96839d5be3a4f5fdeb1823ad7.0
+data\data\com.discord\cache\http-cache\4bc81866a9857a7d7d8779b85f23c7fc.0
+data\data\com.discord\cache\http-cache\56ee3eaf61ba53248daff887bf3b3b2a.0
+data\data\com.discord\cache\http-cache\70689a982bc5034567530df41f755ac8.0
+data\data\com.discord\cache\http-cache\7386578786ebb79ef5a974be6186e4a0.0
+data\data\com.discord\cache\http-cache\7d489f868a37f1c38f13453b2dfbe024.0
+data\data\com.discord\cache\http-cache\88604aa784a493b62e9a754a0bd20f19.0
+data\data\com.discord\cache\http-cache\8c2e481e496a0864a2b282fd50ad100e.0
+data\data\com.discord\cache\http-cache\adfd295b543e033a11d61120477c904d.0
+data\data\com.discord\cache\http-cache\b23d91e5393e5c279b66f3a43df228d8.0
+data\data\com.discord\cache\http-cache\c9a9d37a701bc4fef6721f8bb89cc90c.0
+data\data\com.discord\cache\http-cache\d884f19c1c1a88b8234eb6ca630c0981.0
+data\data\com.discord\cache\http-cache\ea3c9760d2bcb543bedb97ce8a948aa3.0
+data\data\com.discord\cache\http-cache\ed609b35db5ea0a840dddb014e8a76c4.0
+data\data\com.discord\cache\http-cache\fab0fcb1e3ccc3ae74fefb6cfa21b79c.0</p><br /><div class='table-responsive'><table id="dtBasicExample" class="table table-striped table-bordered table-xsm" cellspacing="0" ><thead><tr><th class="th-sm">Sent</th><th class="th-sm">Received</th><th class="th-sm">URL</th><th class="th-sm">Status Line (as stored)</th><th class="th-sm">Content Type</th><th class="th-sm">Content Encoding</th><th class="th-sm">Body Bytes</th><th class="th-sm">Media</th><th class="th-sm">Journal State (as stored)</th><th class="th-sm">Entry Key</th><th class="th-sm">Source File</th></tr></thead><tbody><tr><td>2026-11-16 01:19:26.194000+00:00</td><td>2026-11-16 01:19:26.582000+00:00</td><td>https://discord.com/api/v9/quests/@me</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>25877</td><td></td><td>CLEAN</td><td>116799f7d931e88514d4e5545b05e0ea</td><td>data\data\com.discord\cache\http-cache\116799f7d931e88514d4e5545b05e0ea.0</td></tr><tr><td>2026-11-16 00:45:57.811000+00:00</td><td>2026-11-16 00:45:57.964000+00:00</td><td>https://discord.com/api/v9/promotions?locale=en-US&amp;platform=1</td><td>HTTP/1.1 200 </td><td>application/json</td><td></td><td>2</td><td></td><td>CLEAN</td><td>169be499606315f4c42b75b02e39a5af</td><td>data\data\com.discord\cache\http-cache\169be499606315f4c42b75b02e39a5af.0</td></tr><tr><td>2026-11-16 00:45:55.389000+00:00</td><td>2026-11-16 00:45:55.833000+00:00</td><td>https://discord.com/api/v9/quests/decision?placement=2&amp;client_heartbeat_session_id=a76395bd-002e-4d7f-a141-51c06119487a&amp;client_ad_session_id=77c73c49-2481-4f8e-8c87-15f05f0228b9</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>974</td><td></td><td>CLEAN</td><td>1b396c7648c5592fa9dc692efc16f1ab</td><td>data\data\com.discord\cache\http-cache\1b396c7648c5592fa9dc692efc16f1ab.0</td></tr><tr><td>2026-11-16 01:22:41.838000+00:00</td><td>2026-11-16 01:22:42.055000+00:00</td><td>https://discord.com/api/v9/users/211249226418618369/profile?with_mutual_guilds=true&amp;with_mutual_friends=false&amp;with_mutual_friends_count=false</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>724</td><td></td><td>CLEAN</td><td>1c8db3f01e3b59394352ed3576cf5b54</td><td>data\data\com.discord\cache\http-cache\1c8db3f01e3b59394352ed3576cf5b54.0</td></tr><tr><td>2026-11-16 01:19:26.251000+00:00</td><td>2026-11-16 01:19:26.464000+00:00</td><td>https://discord.com/api/v9/quests/decision?placement=2&amp;client_heartbeat_session_id=a76395bd-002e-4d7f-a141-51c06119487a&amp;client_ad_session_id=9bf294a2-9ca8-4260-9e6a-a2f77066cc5e</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>972</td><td></td><td>CLEAN</td><td>1d4ee4297264a95a8383857ba87ab7b3</td><td>data\data\com.discord\cache\http-cache\1d4ee4297264a95a8383857ba87ab7b3.0</td></tr><tr><td>2026-11-16 00:45:52.508000+00:00</td><td>2026-11-16 00:45:52.651000+00:00</td><td>https://discord.com/api/v9/users/@me/affinities/guilds</td><td>HTTP/1.1 200 </td><td>application/json</td><td></td><td>24</td><td></td><td>CLEAN</td><td>3d328aef3e4929a5f6dcfc48f51afcaf</td><td>data\data\com.discord\cache\http-cache\3d328aef3e4929a5f6dcfc48f51afcaf.0</td></tr><tr><td>2026-11-16 00:45:58.233000+00:00</td><td>2026-11-16 00:45:58.420000+00:00</td><td>https://discord.com/api/v9/users/@me/applications/521842831262875670/entitlements?exclude_consumed=false</td><td>HTTP/1.1 200 </td><td>application/json</td><td></td><td>3</td><td></td><td>CLEAN</td><td>47e02af96839d5be3a4f5fdeb1823ad7</td><td>data\data\com.discord\cache\http-cache\47e02af96839d5be3a4f5fdeb1823ad7.0</td></tr><tr><td>2026-11-16 00:45:58.035000+00:00</td><td>2026-11-16 00:45:58.056000+00:00</td><td>https://cdn.discordapp.com/changelogs/config_1.json?x=9</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>142</td><td></td><td>CLEAN</td><td>4bc81866a9857a7d7d8779b85f23c7fc</td><td>data\data\com.discord\cache\http-cache\4bc81866a9857a7d7d8779b85f23c7fc.0</td></tr><tr><td>2026-11-16 00:45:54.897000+00:00</td><td>2026-11-16 00:45:55.081000+00:00</td><td>https://discord.com/api/v9/users/@me/join-request-guilds</td><td>HTTP/1.1 200 </td><td>application/json</td><td></td><td>3</td><td></td><td>CLEAN</td><td>56ee3eaf61ba53248daff887bf3b3b2a</td><td>data\data\com.discord\cache\http-cache\56ee3eaf61ba53248daff887bf3b3b2a.0</td></tr><tr><td>2026-11-16 00:45:21.003000+00:00</td><td>2026-11-16 00:45:21.220000+00:00</td><td>https://discord.com/api/v9/auth/location-metadata</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>128</td><td></td><td>CLEAN</td><td>70689a982bc5034567530df41f755ac8</td><td>data\data\com.discord\cache\http-cache\70689a982bc5034567530df41f755ac8.0</td></tr><tr><td>2026-11-16 01:08:06.564000+00:00</td><td>2026-11-16 01:08:06.723000+00:00</td><td>https://discord.com/api/v9/users/@me/affinities/v2/users</td><td>HTTP/1.1 404 </td><td>application/json</td><td></td><td>40</td><td></td><td>CLEAN</td><td>7386578786ebb79ef5a974be6186e4a0</td><td>data\data\com.discord\cache\http-cache\7386578786ebb79ef5a974be6186e4a0.0</td></tr><tr><td>2026-11-16 01:08:36.773000+00:00</td><td>2026-11-16 01:08:36.890000+00:00</td><td>https://discord.com/api/v9/sticker-packs/847199849233514549?country_code=CA</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>3544</td><td></td><td>CLEAN</td><td>7d489f868a37f1c38f13453b2dfbe024</td><td>data\data\com.discord\cache\http-cache\7d489f868a37f1c38f13453b2dfbe024.0</td></tr><tr><td>2026-11-16 00:45:57.824000+00:00</td><td>2026-11-16 00:45:58.020000+00:00</td><td>https://discord.com/api/v9/users/@me/collectibles-marketing?platform=1</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>149</td><td></td><td>CLEAN</td><td>88604aa784a493b62e9a754a0bd20f19</td><td>data\data\com.discord\cache\http-cache\88604aa784a493b62e9a754a0bd20f19.0</td></tr><tr><td>2026-11-16 01:08:36.010000+00:00</td><td>2026-11-16 01:08:36.182000+00:00</td><td>https://discord.com/api/v9/users/@me/billing/payment-sources</td><td>HTTP/1.1 200 </td><td>application/json</td><td></td><td>3</td><td></td><td>CLEAN</td><td>8c2e481e496a0864a2b282fd50ad100e</td><td>data\data\com.discord\cache\http-cache\8c2e481e496a0864a2b282fd50ad100e.0</td></tr><tr><td>2026-11-16 00:45:18.824000+00:00</td><td>2026-11-16 00:45:18.977000+00:00</td><td>https://discord.com/api/v9/apex/experiments?surface=2</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>249</td><td></td><td>CLEAN</td><td>adfd295b543e033a11d61120477c904d</td><td>data\data\com.discord\cache\http-cache\adfd295b543e033a11d61120477c904d.0</td></tr><tr><td>2026-11-16 00:46:18.497000+00:00</td><td>2026-11-16 00:46:18.511000+00:00</td><td>https://latency.discord.media/rtc?v=1</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>203</td><td></td><td>CLEAN</td><td>b23d91e5393e5c279b66f3a43df228d8</td><td>data\data\com.discord\cache\http-cache\b23d91e5393e5c279b66f3a43df228d8.0</td></tr><tr><td>2026-11-16 00:45:57.856000+00:00</td><td>2026-11-16 00:45:58.021000+00:00</td><td>https://discord.com/api/v9/users/@me/saved-messages?bookmark_ids=true</td><td>HTTP/1.1 404 </td><td>application/json</td><td>gzip</td><td>66</td><td></td><td>CLEAN</td><td>c9a9d37a701bc4fef6721f8bb89cc90c</td><td>data\data\com.discord\cache\http-cache\c9a9d37a701bc4fef6721f8bb89cc90c.0</td></tr><tr><td>2026-11-16 01:08:34.360000+00:00</td><td>2026-11-16 01:08:34.534000+00:00</td><td>https://discord.com/api/v9/channels/1571693316968550410/messages?limit=25</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>351</td><td></td><td>CLEAN</td><td>d884f19c1c1a88b8234eb6ca630c0981</td><td>data\data\com.discord\cache\http-cache\d884f19c1c1a88b8234eb6ca630c0981.0</td></tr><tr><td>2026-11-16 00:45:58.269000+00:00</td><td>2026-11-16 00:45:58.288000+00:00</td><td>https://cdn.discordapp.com/changelogs/1/1559649161421258943/en-US.json?x=9</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>1579</td><td></td><td>CLEAN</td><td>ea3c9760d2bcb543bedb97ce8a948aa3</td><td>data\data\com.discord\cache\http-cache\ea3c9760d2bcb543bedb97ce8a948aa3.0</td></tr><tr><td>2026-11-16 01:08:36.101000+00:00</td><td>2026-11-16 01:08:36.255000+00:00</td><td>https://discord.com/api/v9/users/@me/billing/subscriptions?sync_level=2</td><td>HTTP/1.1 200 </td><td>application/json</td><td></td><td>3</td><td></td><td>CLEAN</td><td>ed609b35db5ea0a840dddb014e8a76c4</td><td>data\data\com.discord\cache\http-cache\ed609b35db5ea0a840dddb014e8a76c4.0</td></tr><tr><td>2026-11-16 00:45:16.277000+00:00</td><td>2026-11-16 00:45:16.957000+00:00</td><td>https://discord.com/api/v9/experiments?with_guild_experiments=true</td><td>HTTP/1.1 200 </td><td>application/json</td><td>gzip</td><td>1659</td><td></td><td>CLEAN</td><td>fab0fcb1e3ccc3ae74fefb6cfa21b79c</td><td>data\data\com.discord\cache\http-cache\fab0fcb1e3ccc3ae74fefb6cfa21b79c.0</td></tr></tbody><tfoot><tr><th>Sent</th><th>Received</th><th>URL</th><th>Status Line (as stored)</th><th>Content Type</th><th>Content Encoding</th><th>Body Bytes</th><th>Media</th><th>Journal State (as stored)</th><th>Entry Key</th><th>Source File</th></tr></tfoot></table></div>
+            </main>
+        </div>
+    </div>
+
+    <!-- End your project here-->
+
+    <!-- jQuery -->
+    <script type="text/javascript" src="_elements/MDB-Free_4.13.0/js/jquery.min.js"></script>
+    <!-- Bootstrap tooltips -->
+    <script type="text/javascript" src="_elements/MDB-Free_4.13.0/js/popper.min.js"></script>
+    <!-- Bootstrap core JavaScript -->
+    <script type="text/javascript" src="_elements/MDB-Free_4.13.0/js/bootstrap.js"></script>
+    <!-- MDB core JavaScript -->
+    <script type="text/javascript" src="_elements/MDB-Free_4.13.0/js/mdb.min.js"></script>
+    <!-- Your custom scripts -->
+    <!-- MDBootstrap Datatables  -->
+    <script type="text/javascript" src="_elements/MDB-Free_4.13.0/js/addons/datatables.min.js"></script>
+    <!-- Chart.js -->
+    <script type="text/javascript" src="_elements/chart.umd.min.js"></script>
+    <script type="text/javascript" src="_elements/moment.min.js"></script>
+    <script type="text/javascript" src="_elements/timeline/js/timeline.min.js"></script>
+    <!-- Garmin Functions -->
+    <script type="text/javascript" src="_elements/garmin-functions.js"></script>
+    <script type="text/javascript" src="_elements/chat.js"></script>
+
+    <script>
+        $(document).ready(function() {
+            $('#dtBasicExample').DataTable({
+                //"scrollY": "60vh",
+                //"scrollX": "10%",
+                //"scrollCollapse": true,
+                "aLengthMenu": [[ 15, 50, 100, -1 ], [ 15, 50, 100, "All" ]],
+            });
+            $('.dataTables_length').addClass('bs-select');
+            $('#mySpinner').remove();
+            //$('#infiniteLoading').remove();
+        });
+    </script>
+
+    <script>
+        var elemScrollTop = document.getElementById("sidebar_id").scrollTop.toString();
+        document.addEventListener("DOMContentLoaded", function() {
+            var element = document.getElementById("sidebar_id");
+            element.addEventListener("scroll", function() {
+                elemScrollTop = document.getElementById("sidebar_id").scrollTop.toString();
+            });
+        });
+        $('a.nav-link').click(function(e) {
+            e.preventDefault();
+            location.href = $(this).attr('href') + "?navpos=" + elemScrollTop;
+        });
+    </script>
+
+    </body>
+</html>

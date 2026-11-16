@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="pref_attachment_encrypted_secret">{&quot;iv&quot;:&quot;kmfGBqhhznCCN4qO&quot;,&quot;data&quot;:&quot;9m/FiJvu3q5JY6UKUzDUatAMFxm5DbIGS/PKlf4tUCxtsL/KhmAYXyZxoan8Z+mBEH1xP3+1PD3lGK8RLaYfJcxUH1ALCp+eLUVp&quot;}</string>
+    <boolean name="has_seen_gif_metadata_warning" value="true" />
+    <boolean name="pref_is_using_fcm" value="true" />
+    <boolean name="migrated_to_disabling_kdf" value="true" />
+    <int name="last_version_code" value="456" />
+    <boolean name="pref_disable_passphrase" value="true" />
+    <string name="in_app_review_state">{&quot;type&quot;:&quot;waiting&quot;,&quot;appUpdated&quot;:false}</string>
+    <long name="pref_last_vacuum_time" value="1794794300590" />
+    <long name="last_path_rotation" value="1794796130906" />
+    <string name="pref_log_encrypted_secret">{&quot;iv&quot;:&quot;uzBJq8EPorYO5IXw&quot;,&quot;data&quot;:&quot;qZegbVtEpMavs0JdfOD2LodxyNR0d8yiSBC7eJPU0YL5KN3EORigarmlmkVfmpls&quot;}</string>
+    <boolean name="migrated_to_multi_part_config" value="true" />
+    <string name="pref_database_encrypted_secret">{&quot;iv&quot;:&quot;Lf7YMRwDtK68jUfc&quot;,&quot;data&quot;:&quot;2HLVXQbT9OOWwJa7tcMBgzCFVa6Khdc/69cDAa2e/5CPQripQTZeQyzmRYYw84am&quot;}</string>
+    <boolean name="notifications.channels.migrated" value="true" />
+    <string name="snode_pool_seed_marker">MAIN_NET|https://seed1.getsession.org:4443/,https://seed2.getsession.org:4443/,https://seed3.getsession.org:4443/</string>
+    <long name="last_snode_pool_refresh" value="1794794325520" />
+    <boolean name="poller.had_successful_poll" value="true" />
+</map>
