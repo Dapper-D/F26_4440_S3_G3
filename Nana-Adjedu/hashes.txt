@@ -1,0 +1,8 @@
+SHA256 hashes of the evidence (Nana: Reddit and Instagram)
+
+reddit.tar     3241bbb3653ab45a421cb6c3e878ddab145980df663dbf986371f2c151f261b0
+instagram.tar  d5d405bd21943315bc51c69ab357c0f8700d8bdb2c2786db7c844b10b97b7573
+
+The hashes are for the .tar files. Unzip reddit.zip and instagram.zip first, then check with:
+certutil -hashfile reddit.tar SHA256
+certutil -hashfile instagram.tar SHA256
