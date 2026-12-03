@@ -1,0 +1,32 @@
+examiner,app,id,action,aleapp,andriller,our_parser
+Nana Adjedu,Reddit,R-01,Viewed posts,No,No,Yes
+Nana Adjedu,Reddit,R-02,Saved post 1,No,No,Yes
+Nana Adjedu,Reddit,R-03,Saved post 2,No,No,Yes
+Nana Adjedu,Reddit,R-04,Comment Bluefinch 02,No,No,Yes
+Nana Adjedu,Reddit,R-05,Upvote,No,No,Yes
+Nana Adjedu,Reddit,R-06,Downvote,No,No,Yes
+Nana Adjedu,Reddit,R-07,Chat Bluefinch 03 (sent),Yes,No,No
+Nana Adjedu,Reddit,R-08,Chat Bluefinch 04 (reply),Yes,No,No
+Nana Adjedu,Instagram,I-01,Post Bluefinch 05,Partial,No,Yes
+Nana Adjedu,Instagram,I-02,Viewed stories,No,No,Partial
+Nana Adjedu,Instagram,I-03,Comment Bluefinch 06,No,No,No
+Nana Adjedu,Instagram,I-04,DM Bluefinch 07 (sent),Yes,No,Yes
+Nana Adjedu,Instagram,I-05,DM Bluefinch 08 (reply),Yes,No,Yes
+Nana Adjedu,Instagram,I-06,Followed accounts,No,No,Yes
+Omoworare Dapo,Discord,DC-01,Sent text,No,No,No
+Omoworare Dapo,Discord,DC-02,Sent text,No,No,No
+Omoworare Dapo,Discord,DC-03,Sent photo,No,No,No
+Omoworare Dapo,Discord,DC-04,Sent file,No,No,No
+Omoworare Dapo,Discord,DC-05,Voice message,No,No,Yes
+Omoworare Dapo,Discord,DC-06,Edited message,No,No,No
+Omoworare Dapo,Discord,DC-07,Deleted message,No,No,No
+Omoworare Dapo,Discord,DC-08,Emoji reaction,No,No,No
+Omoworare Dapo,Discord,DC-09,DM sent,Partial,No,No
+Omoworare Dapo,Discord,DC-10,DM received,No,No,No
+Omoworare Dapo,Session,SE-01,Sent text,No,No,No
+Omoworare Dapo,Session,SE-02,Sent text,No,No,No
+Omoworare Dapo,Session,SE-03,Sent photo,Partial,No,Partial
+Omoworare Dapo,Session,SE-04,Sent file,Partial,No,Partial
+Omoworare Dapo,Session,SE-05,Voice message,Partial,No,Partial
+Omoworare Dapo,Session,SE-06,Deleted message,No,No,No
+Omoworare Dapo,Session,SE-07,Received reply,No,No,No
